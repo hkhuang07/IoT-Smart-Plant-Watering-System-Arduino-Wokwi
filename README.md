@@ -983,10 +983,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Huỳnh Quốc Huy**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
-- Portfolio: [yourwebsite.com](https://yourwebsite.com)
+- GitHub: [@hkhuang7](https://github.com/hkhuang07)
+- Email: huykyunh.k@gmail.com
+- LinkedIn: [Huynh Quoc Huy](https://www.linkedin.com/in/hkhuang07/)
 
 ### Acknowledgments
 
@@ -1008,9 +1007,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🌐 Links
 
-- **Repository**: [github.com/yourusername/iot-smartgarden-esp32-nodejs-wokwi](https://github.com/yourusername/iot-smartgarden-esp32-nodejs-wokwi)
-- **Documentation**: [docs.yourproject.com](https://docs.yourproject.com)
-- **Live Demo**: [demo.yourproject.com](https://demo.yourproject.com)
+- **Repository**: [https://github.com/hkhuang07/IoT-SmartGarden-ESP32-NodeJS-Wokwi](https://github.com/hkhuang07/IoT-SmartGarden-ESP32-NodeJS-Wokwi)
 - **Wokwi Projects**: See `wokwi-project-link.txt`
 
 ---
@@ -1023,7 +1020,6 @@ If you find this project helpful, please consider:
 - 🐛 Reporting bugs
 - 💡 Suggesting new features
 - 📖 Improving documentation
-- 💰 [Sponsoring the project](https://github.com/sponsors/yourusername)
 
 ---
 
